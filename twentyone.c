@@ -4,7 +4,7 @@ int main(void)
 {
 printf("bhim bahadur magar\n\n");
 
-int n,table; 
+int n; 
 printf("Enter the number of which table you want:");
 scanf("%d",&n);
 
