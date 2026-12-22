@@ -1,0 +1,20 @@
+#include <stdio.h> 
+
+int main(void)
+{
+#ifndef ONLINE_JUDGEMENT
+	freopen("input.txt","r",stdin);
+#endif
+
+int n;
+scanf("%d",&n);
+printf("The factorial numbers of%d are:",n);
+for(int i = 1; i<=n; i++)
+{
+if(n % i == 0)
+{
+printf("%d",i);
+}
+}
+printf("\n");
+};
