@@ -1,18 +1,27 @@
+
+// The output i want : 
+// [a,e,b,d] => [a,b,d,e] 
+//
+// The process that need to be follows: 
 #include <stdio.h> 
+#include <string.h> 
 
 int main(void)
 {
-#ifndef ONLINE_JUDGE
-freopen("input.txt","r",stdin);
-#endif
+    char stringOne[] = "abce";
+    char stringTwo[] = "abed";
+    int compare; 
 
-int n,i,j; 
-scanf("%d",&n); 
-scanf("%d",&i); 
-j = n + i; 
-printf("%d\n",j); 
+    compare = strcmp(stringOne,stringTwo); 
+    printf("Compare %d\n",compare);
 
-}; 
+if(compare > 0){
+    printf("%s\n",stringOne);
+}else if(compare < 0)
+{
+    printf("%s\n",stringTwo);
+} else{
+printf("%s is equal to %s\n",stringOne,stringTwo);
+};
 
-
-// #ifndef ONLINE_JUDGE
+};
