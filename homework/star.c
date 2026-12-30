@@ -57,4 +57,42 @@ int main(void)
                 3,4,5
         and so on.....;....
     */
+
+    /*
+    3. The expected output :
+        1
+        12
+        123
+        1234
+        12345
+    */
+
+    for (int i = 0; i < 5; i++)
+    {
+        for (int j = 1; j <= i + 1; j++)
+        {
+            printf("%d", j);
+        }
+        printf("\n");
+    };
+
+    printf("\n\n");
+
+    /*
+    4. the expected output :
+        1
+        22
+        333
+        4444
+        55555
+    */
+
+    for (int i = 1; i <= 5; i++)
+    {
+        for (int j = 1; j <= i; j++)
+        {
+            printf("%d", i);
+        }
+        printf("\n");
+    }
 }
