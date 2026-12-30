@@ -1,50 +1,60 @@
-// Print the stars;
-
 #include <stdio.h>
 
 int main(void)
 {
-    int number;
-    printf("Enter the number:");
-    scanf("%d", &number);
+    /* the output i want :
 
+        *    - 1
+        **    - 12
+        ***   -- 123
+        ****  --- 1234;
 
-    for(int i = 0; i < number; i++)
+    */
+
+    for (int i = 0; i <= 4; i++)
     {
-        for(int j = 0; j < number; i++)
+        for (int j = 1; j <= i + 1; j++)
         {
-            printf("%d",i);
-        }
+            printf("*");
+        };
+        printf("\n");
     };
 
+    printf("\n\n");
+
+    for (int i = 0; i <= 4; i++)
+    {
+        for (int j = i + 1; j <= 4; j++) // this is my bad habit. i always do this kind of mistake in the loop.
+        {
+            printf("*");
+        }
+        printf("\n");
+    };
 
     /*
-    the user input : 5; 
+    output :
+        *****
+        ****
+        ***
+        **
+        *
+    */
 
-    the for loop at the first time : 
-    1 
-    in the first loop of the j it will become : 
-    12345; 
+    // the process of the second code will be like this :
 
-    // and in second loop of the i it will become: 
-    2  
-    and in the second loop of the j it will become:
-    12345;
-
-    and in the 
-    3
-    12345;
-
-    4
-    12345
-
-    5
-    12345
-
-
-    1
-    12345
-    
-    
+    /*
+        first loop = 0;
+        second loop = j = 0 + 1 = 1; (1<=5)
+        the loop print :
+                1,2,3,4,5
+        first loop = 1;
+        second loop = j = 1 + 1 = 2; (2 <= 5);
+        the loop print :
+                2,3,4,5
+        the first loop = 2;
+        third loop = j = 2 + 1 = 3; (3 <= 5)
+            the loop print :
+                3,4,5
+        and so on.....;....
     */
 }
