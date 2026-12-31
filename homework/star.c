@@ -95,4 +95,101 @@ int main(void)
         }
         printf("\n");
     }
-}
+
+    /*
+    The another expected that we want that is :
+    5
+    44
+    333
+    2222
+    11111
+    */
+
+    printf("\n\n");
+
+    for (int i = 5; i >= 1; i--)
+    {
+        for (int j = 5; j >= i; j--)
+        {
+            printf("%d", i);
+        }
+        printf("\n");
+    };
+
+    printf("\n\n");
+
+    for (int i = 5; i >= 1; i--)
+    {
+        for (int j = 5; j >= i; j--)
+        {
+            printf("%d", j);
+        };
+        printf("\n");
+    };
+
+    printf("\n\n");
+
+    /*
+        the expected output :
+        12345
+        1234
+        123
+        12
+        1
+
+
+        // let's break it down.
+        first i need this conditions :
+        at first i need the loop :
+            to get the one
+            and again the one
+            but the it has to decrement from the one.
+
+            --> one time
+
+For an example :
+in the first 5;
+then in the second let's go to the 5;
+-> 12345
+and in the another loop make the 5 -> 4
+and in the second loop let's do this process again.
+let's go from 1 to 4;
+1234
+and so like this
+You will get the output like this :
+
+12345
+1234
+123
+12
+1
+*/
+
+    for (int i = 5; i >= 1; i--)
+    {
+        for (int j = 1; j <= i; j++)
+        {
+            printf("%d", j);
+        }
+        printf("\n");
+    }
+    
+printf("\n");
+
+/* Expected output of this code : 
+* 55555
+* 4444
+* 333
+* 22
+* 1 
+* */
+    for (int i = 5; i >= 1; i--)
+    {
+        for (int j = 1; j <= i; j++)
+        {
+            printf("%d", i);
+        }
+        printf("\n");
+    }
+
+};
